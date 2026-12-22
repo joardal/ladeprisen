@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T04:00:09.596Z",
+  "generatedAt": "2026-12-22T04:00:10.427Z",
   "operators": [
     {
       "id": "circle-k",
       "name": "Circle K",
       "status": "current",
       "sourceUrl": "https://www.circlek.no/lading/ladepriser",
-      "fetchedAt": "2026-12-21T04:00:08.181Z",
+      "fetchedAt": "2026-12-22T04:00:08.287Z",
       "rates": [
         {
           "customerType": "drop-in",
@@ -63,14 +63,14 @@
           "region": "highest-national"
         }
       ],
-      "checkedAt": "2026-12-21T04:00:09.595Z"
+      "checkedAt": "2026-12-22T04:00:10.426Z"
     },
     {
       "id": "eviny",
       "name": "Eviny",
       "status": "current",
       "sourceUrl": "https://hurtiglading.eviny.no/",
-      "fetchedAt": "2026-12-21T04:00:08.262Z",
+      "fetchedAt": "2026-12-22T04:00:08.377Z",
       "rates": [
         {
           "customerType": "drop-in",
@@ -93,7 +93,7 @@
       "name": "IONITY",
       "status": "current",
       "sourceUrl": "https://www.ionity.eu/subscriptions",
-      "fetchedAt": "2026-12-21T04:00:08.219Z",
+      "fetchedAt": "2026-12-22T04:00:08.324Z",
       "rates": [
         {
           "customerType": "drop-in",
@@ -130,7 +130,7 @@
       "name": "Ishavsveien",
       "status": "current",
       "sourceUrl": "https://www.ishavsveien.no/priser/",
-      "fetchedAt": "2026-12-21T04:00:08.634Z",
+      "fetchedAt": "2026-12-22T04:00:10.277Z",
       "rates": [
         {
           "customerType": "drop-in",
@@ -238,14 +238,14 @@
           "region": null
         }
       ],
-      "checkedAt": "2026-12-21T04:00:08.678Z"
+      "checkedAt": "2026-12-22T04:00:08.798Z"
     },
     {
       "id": "lad-opp",
       "name": "Lad Opp",
       "status": "current",
       "sourceUrl": "https://ladopp.no/betaling/",
-      "fetchedAt": "2026-12-21T04:00:09.410Z",
+      "fetchedAt": "2026-12-22T04:00:10.066Z",
       "rates": [
         {
           "customerType": "drop-in",
@@ -285,14 +285,14 @@
           "region": null
         }
       ],
-      "checkedAt": "2026-12-21T04:00:08.233Z"
+      "checkedAt": "2026-12-22T04:00:08.313Z"
     },
     {
       "id": "porsche",
       "name": "Porsche",
       "status": "current",
       "sourceUrl": "https://ask.porsche.com/no/no-NO/charging-service-price-list/?q=&tab=charging-service",
-      "fetchedAt": "2026-12-21T04:00:08.420Z",
+      "fetchedAt": "2026-12-22T04:00:08.666Z",
       "rates": [
         {
           "customerType": "drop-in",
@@ -315,7 +315,7 @@
       "name": "Ragde Charge",
       "status": "current",
       "sourceUrl": "https://ragde.no/charge/",
-      "fetchedAt": "2026-12-21T04:00:08.914Z",
+      "fetchedAt": "2026-12-22T04:00:09.024Z",
       "rates": [
         {
           "customerType": "drop-in",
@@ -352,12 +352,12 @@
       "name": "Recharge",
       "status": "current",
       "sourceUrl": "https://rechargeinfra.com/no/",
-      "fetchedAt": "2026-12-21T04:00:08.553Z",
+      "fetchedAt": "2026-12-22T04:00:08.719Z",
       "rates": [
         {
           "customerType": "drop-in",
           "label": "Drop-in",
-          "amount": 7.19,
+          "amount": 7.49,
           "currency": "NOK",
           "unit": "kWh",
           "power": {
@@ -417,7 +417,7 @@
           "region": "highest-national"
         }
       ],
-      "checkedAt": "2026-12-21T04:00:09.595Z"
+      "checkedAt": "2026-12-22T04:00:10.426Z"
     }
   ]
 }
